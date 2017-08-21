@@ -18,7 +18,7 @@ The user can interact with the simulation from the simulation GUI. He can submit
 
 ### Some general information
 - Supported Directions are [**N**, **S**, **E**, **W**]
-- The user can only turn drones ON (`Active`) or Off (`Off`), rest all the states are automatically handled by the drone mechanics. To read more about the drone mechanics, read the [drone design]() page.
+- The user can only turn drones ON (`Active`) or Off (`Off`), rest all the states are automatically handled by the drone mechanics. To read more about the drone mechanics, read the [drone design](https://github.com/HTTP-APIs/hydra-flock-demo/wiki/Drone-Design) page.
 - Speed can be any number less than the `MaxSpeed` value of the drone, for any value greater than `MaxSpeed`, drones will use the `MaxSpeed` value. 
 
 
