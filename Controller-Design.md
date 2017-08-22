@@ -8,13 +8,13 @@ This page explains the design, architecture and the implementation of [Controlle
 The central controller is a Hydra based API server acting as a central datastore and control center for all the drones. All active drones submit their status updates every 15 seconds to the central controller. Just like drones the central controller also has a client part that can be used to issue commands to different drones.
 
 ### Main Features
-- It acts as a central database for all the drones to store their logs and sensor data. This is be done using the drone          client side, drones issue POST/PUT requests after every 15 seconds or upon some status change. The central controller has different endpoints for different types of data.
+- It acts as a central database for all the drones to store their logs and sensor data. This is being done using the drone client side, drones issue POST/PUT requests after every 15 seconds or upon some status change. The central controller has different endpoints for different types of data.
     - `/api/DroneCollection/<drone_id>` Each active drone updates their drone object using `PUT/POST` requests here, every 15 seconds.
     - `/api/DatastreamCollection/` Datastream from the drone sensors is stored here.
     - `/api/DroneLogCollection/` Logs related to drones are stored here.
     - `/api/ControllerLogCollection` Logs related to the controller are stored here.
     - `/api/HttpApiLogCollection` Logs related to general interactions between different components are stored here.
-- The user can issue message to the central controller at `/api/MessageCollection/` in structured format. The message is then parsed and commands are issued to the respective drones.
+- The user can issue a message to the central controller at `/api/MessageCollection/` in a structured format. The message is then parsed and commands are issued to the respective drones.
 - The server will act as an intermediate if different drones want to interact with each other. For example -  If some drone wants to know the position of all nearby drones.
 - The central controller acts as the main docking station to recharge drones.
 
@@ -35,7 +35,7 @@ Central controller is driven by a 17 second time loop (2 second delay to let dro
     finally:
         threading.Timer(LOOP_TIME, main).start()
 ```
-In the main Loop the controller tries to handle two things.
+In the main Loop, the controller tries to handle two things.
 - The messages submitted by the user
 - Anomalies detected by drones
 
