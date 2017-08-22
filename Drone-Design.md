@@ -124,7 +124,7 @@ The speed of each drone can be controlled by user from the Simulation GUI.<br/>
 - **Active** -
 Active is the drone default drone status, in this state the drone is free to move around within the area of interest.
 - **Inactive** -
-Inactive is like power saving mode. Drone takes only 1/4 battery in this state and all the sensors are turned off. Drones use this state to return back to the central controller for charging.
+The inactive mode is like power saving mode. Drone takes only 1/4 battery in this state and all the sensors are turned off. Drones use this state to return back to the central controller for charging.
 - **Charging** - 
 Drones need to return to the central controller for charging. Drones change their status to `Charging` once they reach the central controller.
 - **Confirming** - 
