@@ -14,7 +14,7 @@ The simulation uses the [Hydrus](https://github.com/HTTP-APIs/hydrus/) and [Hydr
 * `./bootstrap-dev.sh`
 
 ## Interacting with the simulation
-The user can interact with the simulation from the simulation GUI. He can submit messages in structured format to the central controller, the central controller will then parse the submitted message and issue commands to respective drones. Progress can be seen in controller and drone logs in the GUI.
+The user can interact with the simulation from the simulation GUI. He can submit messages in a structured format to the central controller, the central controller will then parse the submitted message and issue commands to respective drones. Progress can be seen in controller and drone logs in the GUI.
 
 ### Some general information
 - Supported Directions are [**N**, **S**, **E**, **W**]
@@ -28,7 +28,7 @@ The user can interact with the simulation from the simulation GUI. He can submit
 - `Set Drone 13 status off` (Turn drone with id 13 off.)
 - `Set Drone 8 status active` (Turn drone with id 8 on.)
 
-**NOTE :-**  Changing the drone direction won't work if the drone is in `Confirming` state. 
+**NOTE:-**  Changing the drone direction won't work if the drone is in `Confirming` state. 
 
 ## The simulation has 3 main components:
 - A flock of **N** flying drones (**Drone**)
